@@ -20,3 +20,5 @@ A gulp task uses <code>[lib/index-static.jsx](https://github.com/MozillaFoundati
   2. At run time, it's used on the client-side to dynamically prevent default navigation and leverage `history.pushState()` if available.
 
 * <code>[lib/pages.jsx](https://github.com/MozillaFoundation/Mozilla-Learning/blob/fe7a3ba6012ac4e9356c0a4cb367cc81a12966a8/lib/pages.jsx)</code> contains a `PAGES` constant that maps URLs to functions that return React components. This kind of constitutes an extremely primitive router and it might be useful to migrate to something more robust in the future. It should be noted, however, that we can't lose the ability to be able to *iterate* through all valid routes for the static site generation phase.
+
+* It's quite possible that writing every single page using JSX could be a total pain, and/or unapproachable by learning team members who might want to edit the site. We can always build some sort of adapter that allows us to plop, say, rendered Markdown into the content area of a page on the site, thus turning our current solution into something more akin to Jekyll.
