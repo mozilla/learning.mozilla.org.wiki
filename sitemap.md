@@ -1,4 +1,4 @@
-The most up to date site map can be found [here](http://invis.io/MF2CYHTEK)
+The most up to date site map can be found [on invision](http://invis.io/MF2CYHTEK)
 
 The map can be tracked [in this issue](https://github.com/mozilla/teach.webmaker.org/issues/124)
 
