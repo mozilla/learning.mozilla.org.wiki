@@ -33,7 +33,7 @@ You may also want to email them at totallysillyperson@test.com to say hello!
 
 At this point, someone from the teach staff should manually contact the submitter via email.
 
-Clicking on the link in the email will take the staff member to the Django administration site for the Teach site. Before following this link, **please log in via teach.mozilla.org** (the login is shared between the admin site and the teach site).
+Clicking on the link in the email will take the staff member to the Django administration site for the Teach site. Before following this link, **please log into [teach.mozilla.org](https://teach.mozilla.org/)** (the login is shared between the admin site and the teach site).
 
 ## Accessing the Administration Site
 
