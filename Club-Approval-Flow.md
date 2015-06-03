@@ -43,7 +43,7 @@ When you're logged in to teach.mozilla.org, there should be a "Site Administrati
 
 If you don't see this, then it's because we haven't marked your account as having staff privileges. Please contact Atul or Hannah to have this done.
 
-Clicking on the Site Administration link will eventually present you with a standard pop up a dialog that looks something like this:
+Clicking on the Site Administration link will eventually present you with a standard browser-issued pop up dialog that looks something like this:
 
 <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUsdmU2ENRsKMBEVBzIczj1akQxYaWnPWqi92D2JTO8ySCe3MI0w">
 
