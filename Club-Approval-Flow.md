@@ -67,3 +67,5 @@ Clicking on the name of a club will take you to its detail page, where you will 
 ![2015-05-29_7-53-25](https://cloud.githubusercontent.com/assets/124687/7882070/ddec9ea0-05d7-11e5-9b03-511d6f6feca1.jpg)
 
 Note that changing the status *does not* send a transactional email to the club owner--you'll have to do that manually.
+
+Also note that if a user edits a Club that had been in the "Denied" state, it will switch to "Pending" automatically, though no transactional email will be sent.
