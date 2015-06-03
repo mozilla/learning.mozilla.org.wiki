@@ -1,6 +1,6 @@
 This page documents how Club approval flow works for staff.
 
-It is accurate as of [release 0.0.9](https://github.com/mozilla/teach.webmaker.org/releases/tag/v0.0.9) made on **June 3, 2015**. If that is a long time ago, this document may be woefully out of date.
+It is accurate as of [release 0.0.9](https://github.com/mozilla/teach.webmaker.org/releases/tag/v0.0.9) made on **June 3, 2015**. If that seems like a long time ago, this document may be woefully out of date.
 
 ## Club Submission
 
