@@ -35,6 +35,8 @@ At this point, someone from the teach staff should manually contact the submitte
 
 Clicking on the link in the email will take the staff member to the Django administration site for the Teach site. Before following this link, **please log into [teach.mozilla.org](https://teach.mozilla.org/)** (the login is shared between the admin site and the teach site).
 
+Note than [an email is *also* sent out to the user who submitted the club](https://github.com/mozilla/teach-api/blob/master/clubs/email.py#L1-L16).
+
 ## Accessing the Administration Site
 
 When you're logged in to teach.mozilla.org, there should be a "Site Administration" link in the nav below your username:
