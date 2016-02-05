@@ -1,0 +1,1 @@
+Welcome to the Style Guide for teach.mozilla.org. This documentation is meant to serve as guiding recommendations for maintaining brand consistency across the site. If you have any questions about how these guidelines should be applied, email mofo-design@mozillafoundation.org.
