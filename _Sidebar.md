@@ -6,8 +6,6 @@
     * [[State-of-the-Site-Architecture---March-3-2015]]
   * **Style Guide**
     * [[Introduction]]
-      * [[Goals & Features]]
-      * [[Contributing]]
     * [[Visual Design]]
       * [[Color]]
       * [[Typography]]
