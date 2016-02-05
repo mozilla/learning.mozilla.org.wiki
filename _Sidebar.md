@@ -12,6 +12,7 @@
       * [[Iconography]]
       * [[Illustration]]
       * [[Photography]]
+      * [[Pattern]]
     * [[UI Components]]
       * [[Buttons]]
       * [[Promos]]
