@@ -1,0 +1,1 @@
+This section outlines styles for predominantly visual aspects of the site, including imagery, typography and color.
