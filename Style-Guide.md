@@ -1,0 +1,3 @@
+The style guide for teach.mozilla.org is currently being developed. You can follow the work in progress here: https://redpen.io/ywb006488f91162838
+
+There is also an ongoing audit of teach styles with the aim to simplify and streamline so that design across the site is more consistent and impactful. You can follow those tickets here: https://github.com/mozilla/teach.mozilla.org/labels/design%20audit
