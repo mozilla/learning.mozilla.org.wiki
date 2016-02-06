@@ -2,7 +2,6 @@
   * **[[Home]]**
   * **Processes and resources**
     * [[Club Approval Flow]]
-    * [[sitemap]]
     * [[State-of-the-Site-Architecture---March-3-2015]]
   * **Style Guide**
     * [[Introduction]]
