@@ -16,6 +16,8 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 
 ##Key Findings
 
+Here are the key findings for each of behaviors that we asked about...
+
 **Finding Resources**
 * Even though educators are aware of many great sources of materials and content, they tend to start searches with Google.
 * Educators identify multiple interesting materials when searching via cursory examination and dig into them later when evaluating.
