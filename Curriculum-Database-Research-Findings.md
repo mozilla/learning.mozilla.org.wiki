@@ -50,7 +50,7 @@ The interview was designed to get to know the educator, where and how they taugh
 
 Notes were kept for each participant in separate documents and then compiled into the summary you’re reading now. Each participant was rewarded with a $25 amazon gift card and thanked profusely.
 
-[Insert link to interview question template.](example.com)
+* [Interview Question Template](https://docs.google.com/a/mozilla.com/document/d/1ftVP95DMHxo387Dju2LnK22YpyL-hllCrTS6OjE0Uo4/edit?usp=sharing)
 
 ##What we found
 
