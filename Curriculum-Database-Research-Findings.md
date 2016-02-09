@@ -18,25 +18,25 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 
 Here are the key findings for each of behaviors that we asked about...
 
-**Finding Materials**
+####Finding Materials
 * Even though educators are aware of many great sources of materials and content, they tend to start searches with Google.
 * Educators identify multiple interesting materials when searching via cursory examination and dig into them later when evaluating.
 
-**Evaluating Materials**
+####Evaluating Materials
 * Educators want to know if the materials they’re looking at is developmentally appropriate for the level they are teaching.
 * Educators don’t seem to put much stock into “ratings”, but are interested in reading about other educators’ experiences using a specific material.
 
-**Using Materials**
+####Using Materials
 * Educators like materials that provide instructions and guidance on how adapt the materials to the level they are teaching.
 * Educators want engaging, interactive activities for their students, and like materials with handouts, worksheets, templates and hands-on activities.
 
-**Discovering Materials**
+####Discovering Materials
 * Teachers rely on all sorts of ways to discover new content, but personal relationships and networking seem to play a key role in material discovery.
 * Teachers tend to share their own curriculum informally with each other, and rely on a wide range of services, online communities, and tools to do so.
 
 ##Introduction & Summary
 
-####What we wanted to find out** 
+####What we wanted to find out
 
 We wanted to find out how educators who teach digital skills, including web literacy, currently find, evaluate, use and share teaching materials and resources. We wanted to find this out to inform our design ideas and thinking around the curriculum database that we are thinking of creating.
 
