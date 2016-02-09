@@ -2,6 +2,16 @@
 
 Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 
+###Table of Contents
+
+* [Key Findings](#key-findings)
+* [Introduction & Summary](#introduction--summary)
+* Our Esteemed Participants
+* How Educators Search for Materials
+* How Educators Evaluate Materials
+* How Educators Share Materials
+* How Educators Organize Materials
+* Additional links & Resources
 ###Key Findings
 
 **Finding Resources**
@@ -19,17 +29,6 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 **Discovering Resources**
 * Teachers rely on all sorts of ways to discover new content, but personal relationships and networking seem to play a key role in material discovery.
 * Teachers tend to share their own curriculum informally with each other, and rely on a wide range of services, online communities, and tools to do so.
-
-###Table of Contents
-
-* [Introduction & Summary](#introduction--summary)
-* Our Esteemed Participants
-* How Educators Search for Materials
-* How Educators Evaluate Materials
-* How Educators Share Materials
-* How Educators Organize Materials
-* Additional links & Resources
-
 
 ##Introduction & Summary
 
