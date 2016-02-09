@@ -22,7 +22,7 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 
 ###Table of Contents
 
-* Introduction & Summary
+* [Introduction & Summary](#introduction--summary)
 * Our Esteemed Participants
 * How Educators Search for Materials
 * How Educators Evaluate Materials
