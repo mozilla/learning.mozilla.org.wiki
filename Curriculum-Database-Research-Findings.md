@@ -14,7 +14,7 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 * [How Educators Organize Materials](#how-educators-organize-materials)
 * [Additional links & Resources](#additional-links--resources)
 
-#####Key Findings
+##Key Findings
 
 **Finding Resources**
 * Even though educators are aware of many great sources of materials and content, they tend to start searches with Google.
