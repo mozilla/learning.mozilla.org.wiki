@@ -9,6 +9,7 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 * [Our Esteemed Participants](#our-esteemed-participants)
 * [How Educators Search for Materials](#how-educators-search-for-materials)
 * [How Educators Evaluate Materials](#how-educators-evaluate-materials)
+  * [How Educators see Ratings and Reviews](#how-educators-see-ratings-and-reviews)
 * [How Educators Share Materials](#how-educators-share-materials)
 * [How Educators Organize Materials](#how-educators-organize-materials)
 * [Additional links & Resources](#additional-links--resources)
@@ -191,7 +192,7 @@ We asked participants how they evaluate if materials are high quality and approp
   * Desktop
   * Tablet
 
-####Role of Ratings & Reviews in Evaluating Materials
+##How Educators see Ratings and Reviews
 
 In general, educators do not put a lot of initial emphasis on seeing a rating (like a star system) on teaching materials they are evaluating - they rely more on their own analysis of the material through a closer reading.
 
