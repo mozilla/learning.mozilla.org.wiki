@@ -18,19 +18,19 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 
 Here are the key findings for each of behaviors that we asked about...
 
-**Finding Resources**
+**Finding Materials**
 * Even though educators are aware of many great sources of materials and content, they tend to start searches with Google.
 * Educators identify multiple interesting materials when searching via cursory examination and dig into them later when evaluating.
 
-**Evaluating Resources**
+**Evaluating Materials**
 * Educators want to know if the materials they’re looking at is developmentally appropriate for the level they are teaching.
 * Educators don’t seem to put much stock into “ratings”, but are interested in reading about other educators’ experiences using a specific material.
 
-**Using Resources**
+**Using Materials**
 * Educators like materials that provide instructions and guidance on how adapt the materials to the level they are teaching.
 * Educators want engaging, interactive activities for their students, and like materials with handouts, worksheets, templates and hands-on activities.
 
-**Discovering Resources**
+**Discovering Materials**
 * Teachers rely on all sorts of ways to discover new content, but personal relationships and networking seem to play a key role in material discovery.
 * Teachers tend to share their own curriculum informally with each other, and rely on a wide range of services, online communities, and tools to do so.
 
