@@ -1,7 +1,5 @@
 #Research Findings: How educators search for and evaluate teaching resources online.
 
-February 3, 2016
-
 Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 
 ###Key Findings
