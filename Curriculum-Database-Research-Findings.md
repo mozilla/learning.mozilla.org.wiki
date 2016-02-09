@@ -6,13 +6,14 @@ Research performed by Ricardo Vazquez, Sabrina Ng and Luke Pacholski.
 
 * [Key Findings](#key-findings)
 * [Introduction & Summary](#introduction--summary)
-* Our Esteemed Participants
-* How Educators Search for Materials
-* How Educators Evaluate Materials
-* How Educators Share Materials
-* How Educators Organize Materials
-* Additional links & Resources
-###Key Findings
+* [Our Esteemed Participants](#our-esteemed-participants)
+* [How Educators Search for Materials](#how-educators-search-for-materials)
+* [How Educators Evaluate Materials](#how-educators-evaluate-materials)
+* [How Educators Share Materials](#how-educators-share-materials)
+* [How Educators Organize Materials](#how-educators-organize-materials)
+* [Additional links & Resources](#additional-links--resources)
+
+#####Key Findings
 
 **Finding Resources**
 * Even though educators are aware of many great sources of materials and content, they tend to start searches with Google.
