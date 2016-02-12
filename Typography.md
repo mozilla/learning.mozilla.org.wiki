@@ -11,5 +11,12 @@ We have selected a few fallback fonts so the typography will degrade predictably
 <img width="884" src="https://cloud.githubusercontent.com/assets/2492510/13016890/510d253e-d176-11e5-842a-0fff2f082d1c.png">
 
 # Page elements
-## Hero Heading
+## Typography
+
+For our site, our base font size is 10px. All other type sizes are relative to this measurement (rem). For example, the body text is 1.6rem (16px).  
+  ```
+html { font-size: 62.5%; } 
+body { font-size: 1.6rem; } /* =16px */
+```
+
 <img width="1053" src="https://cloud.githubusercontent.com/assets/2492510/13017056/32cb4096-d177-11e5-85d9-a397593a50cd.png">
