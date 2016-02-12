@@ -1,8 +1,8 @@
 # Line art
 
 Large line art for section headers
-![](https://cloud.githubusercontent.com/assets/1068783/11818015/bbc1dfde-a30c-11e5-94b6-2e46779ca34f.png)
-
+<img width="1078" src="https://cloud.githubusercontent.com/assets/2492510/13017239/116b165a-d178-11e5-824e-574e6a474e92.png">
+<img width="1008" src="https://cloud.githubusercontent.com/assets/2492510/13017240/11810f8c-d178-11e5-9e6b-94d7155b1207.png">
 
 * circle icons have 2px stroke and are 200px wide
 * no fills
@@ -11,7 +11,8 @@ Large line art for section headers
 
 Medium line art for footer call-to-actions
 
-![](https://s3.amazonaws.com/redpen-prod/red-pen-ec937934-acda-4331-f809-168c2ac50c85.jpg)
+<img width="1080" src="https://cloud.githubusercontent.com/assets/2492510/13017242/11998a4e-d178-11e5-92d9-2e8c961a6894.png">
+
 
 * 1px stroke
 * section colour
