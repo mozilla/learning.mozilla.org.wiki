@@ -8,9 +8,7 @@ Fira Sans is Mozilla's official typeface. It is important to note that we should
 
 # Fallback typefaces
 We have selected a few fallback fonts so the typography will degrade predictably or more gracefully.
-Helvetica
-Arial
-Sans Serif
+<img width="884" src="https://cloud.githubusercontent.com/assets/2492510/13016890/510d253e-d176-11e5-842a-0fff2f082d1c.png">
 
     @font-face {
       font-family: "Fira Sans", Helvetica, Arial, sans-serif;
