@@ -34,4 +34,10 @@ We have utilized the white Mozilla Wordmark on various section colours on the si
 
 When talking about _the Mozilla Learning Network_, you should refer to it in its entirety. Avoid using abbreviations such as MLN due to confusion within the wider Leadership Network. Although the URL is teach.mozilla.org, please refrain from referring to the project as Mozilla Teach for consistency purposes. We have also been loosely referred to as Mozilla's education hub but officially we are known as _the Mozilla Learning Network_.
 
+_Adapted from the [Mozilla style guide](https://www.mozilla.org/en-US/styleguide/identity/mozilla/branding/)_
+
+***
+
 # Grid
+
+We are utilizing [Bootstrap's Grid system](http://getbootstrap.com/css/#grid) which includes a responsive, mobile first fluid grid system that appropriately scales up to 12 columns as the device or viewport size increases. Refer to http://getbootstrap.com/css/#grid for more details.
