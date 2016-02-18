@@ -1,3 +1,34 @@
-# Brand
+# Mozilla Branding
+
+For the [teach.mozilla.org](teach.mozilla.org) site, we are utilizing the Mozilla brand and do not distinguish Mozilla Learning Network within the wordmark but in headings as "The Mozilla Learning Network".
+
+## Guidelines
+For all permitted uses of our trademarks, you may not:
+
+*     alter our logos in any way
+*     place a logo in such close proximity to other content that it is indistinguishable
+*     make our logo the most distinctive or prominent feature on your website, printed material or other content
+*     use our logos in a way that suggests any type of association or partnership with Mozilla or approval, sponsorship or endorsement by Mozilla (unless allowed via a license from us)
+*     use our logos in a way that is harmful, deceptive, obscene or otherwise objectionable to the average person
+*     use our logos on websites or other places containing content associated with hate speech, pornography, gambling or illegal activities
+*     use our logos to, or in connection with, content that disparages us or sullies our reputation
+
+The logo files containing our trademarks are available under the following copyright licenses: vector logo files under [CC-BY 3.0](https://creativecommons.org/licenses/by-sa/3.0/) or later; bitmap logo files under [MPL 2](https://www.mozilla.org/en-US/MPL/2.0/).
+
+## Wordmark
+
+The standard Mozilla wordmark is set in Meta Bold. Please download one of the file formats to the right if you need to use it rather than typing and setting it yourself.
+
+![mozilla_wordmark](https://cloud.githubusercontent.com/assets/2492510/13161301/bafcf584-d651-11e5-92d6-25b11f2e8d48.png)
+[Download White Mozilla Wordmark .EPS](https://assets.mozilla.org/portal/assets/#asset/60)
+
+[Download White Mozilla Wordmark .PNG](https://assets.mozilla.org/portal/assets/#asset/61)
+
+[Download Charcoal Mozilla Wordmark .EPS](https://assets.mozilla.org/portal/assets/#asset/64)
+
+[Download Charcoal Mozilla Wordmark .PNG](https://assets.mozilla.org/portal/assets/#asset/62)
+
+We have utilized the white Mozilla Wordmark on various section colours on the side navigation to support the design. For lighter backgrounds and legibility purposes, please use the default charcoal color.
+
 
 # Grid
