@@ -30,5 +30,8 @@ The standard Mozilla wordmark is set in Meta Bold. Please download one of the fi
 
 We have utilized the white Mozilla Wordmark on various section colours on the side navigation to support the design. For lighter backgrounds and legibility purposes, please use the default charcoal color.
 
+## Our Name
+
+When talking about _the Mozilla Learning Network_, you should refer to it in its entirety. Avoid using abbreviations such as MLN due to confusion within the wider Leadership Network. Although the URL is teach.mozilla.org, please refrain from referring to the project as Mozilla Teach for consistency purposes. We have also been loosely referred to as Mozilla's education hub but officially we are known as _the Mozilla Learning Network_.
 
 # Grid
