@@ -17,7 +17,7 @@ Select photography that is engaging visually and tells a story to engage the use
 - contrast and sharpness
 
 ## Copyright 
--creative commons
+Please refer to Creative Commons best practices for attributions [here](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution)
 
 # Hero banners
 
@@ -26,4 +26,6 @@ Photography for hero banners have a dark overlay over image so white text is leg
 <img width="1364" src="https://cloud.githubusercontent.com/assets/2492510/13022122/1698ce4e-d194-11e5-8ad9-16b7678ab063.png">
 
 # In-page photos
+
 Photography seen throughout the site will have a corner radius of 4px and are rectangular shaped.  
+<img width="1422" src="https://cloud.githubusercontent.com/assets/2492510/13184173/353feba6-d6ef-11e5-9a9f-3714553ac156.png">
