@@ -22,4 +22,4 @@ body { font-size: 1.6rem; } /* =16px */
 <img width="1053" src="https://cloud.githubusercontent.com/assets/2492510/13017056/32cb4096-d177-11e5-85d9-a397593a50cd.png">
 
 # Examples
-TBD
+<img width="1386" src="https://cloud.githubusercontent.com/assets/2492510/13188586/26a6519e-d707-11e5-943d-40da3e0b72d4.png">
