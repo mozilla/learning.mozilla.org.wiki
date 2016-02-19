@@ -15,8 +15,11 @@ Choosing photographs with various depths of field that focuses on the subject ca
 ![22885214851_e9163408ce_z](https://cloud.githubusercontent.com/assets/2492510/13184829/f4519898-d6f2-11e5-99b1-fec7aafe3bc0.jpg)
 
 ## Quality
-- resolution
-- contrast and sharpness
+If you are using photographs for larger purposes, like hero banners, ensure the resolution of the photo is large to not appear pixelated. It is recommended to export @2x (at two times the size) for retina displays.
+
+<img width="323" src="https://cloud.githubusercontent.com/assets/2492510/13185035/f83d8b0a-d6f3-11e5-8109-155e47d7c63c.png">
+
+Also, you can use a photo editing program to adjust the contrast and sharpness of the photograph to fine tune its visual quality.
 
 ## Copyright 
 Please refer to Creative Commons best practices for attributions [here](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution)
