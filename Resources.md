@@ -41,3 +41,5 @@ _Adapted from the [Mozilla style guide](https://www.mozilla.org/en-US/styleguide
 # Grid
 
 We are utilizing [Bootstrap's Grid system](http://getbootstrap.com/css/#grid) which includes a responsive, mobile first fluid grid system that appropriately scales up to 12 columns as the device or viewport size increases. Refer to http://getbootstrap.com/css/#grid for more details.
+
+<img width="1079" alt="grid" src="https://cloud.githubusercontent.com/assets/2492510/13162307/f21e2400-d658-11e5-96ad-f2855e24fd91.png">
