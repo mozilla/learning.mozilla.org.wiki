@@ -14,7 +14,7 @@ The base colours are indicated second row from the top. For other shades and tin
 <img width="1258" src="https://cloud.githubusercontent.com/assets/2492510/13185598/ed30c5da-d6f6-11e5-8efc-52eadfb19abb.png">
 
 ## Accent colour palette application:
-TBD
+<img width="961" src="https://cloud.githubusercontent.com/assets/2492510/13189089/3aad44d8-d70a-11e5-838c-0645db19fe76.png">
 
 # Application in code
 
