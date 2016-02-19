@@ -14,8 +14,8 @@ If you are using LESS as the CSS preprocessor you can generate base colour varia
 
 # Examples
 
-Base colour palette application:
+## Base colour palette application:
 <img width="1258" src="https://cloud.githubusercontent.com/assets/2492510/13185598/ed30c5da-d6f6-11e5-8efc-52eadfb19abb.png">
 
-Accent colour palette application:
+## Accent colour palette application:
 TBD
