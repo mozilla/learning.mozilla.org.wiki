@@ -13,6 +13,5 @@
       * [[Iconography]]
       * [[Illustration]]
       * [[Photography]]
-      * [[Pattern]]
     * [[UI Components]]
     * [[Resources]]
