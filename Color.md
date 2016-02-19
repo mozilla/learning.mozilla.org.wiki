@@ -7,6 +7,8 @@ If you are using LESS as the CSS preprocessor you can generate base colour varia
 
 <img width="1387" src="https://cloud.githubusercontent.com/assets/2492510/13185266/0b28512c-d6f5-11e5-97d3-120e94676ac3.png">
 
+<img width="1258" src="https://cloud.githubusercontent.com/assets/2492510/13185598/ed30c5da-d6f6-11e5-8efc-52eadfb19abb.png">
+
 # Accent Palette
 
 <img width="1014" src="https://cloud.githubusercontent.com/assets/2492510/13016850/0ce643ea-d176-11e5-9640-a1afc0cbe6ff.png">
