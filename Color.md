@@ -6,7 +6,7 @@ The base colours are indicated second row from the top. For other shades and tin
 
 # Accent Palette
 
-<img width="1014" src="https://cloud.githubusercontent.com/assets/2492510/13016850/0ce643ea-d176-11e5-9640-a1afc0cbe6ff.png">
+<img width="1148" src="https://cloud.githubusercontent.com/assets/2492510/13189314/8275f11a-d70b-11e5-9c69-ed4d8682bb5b.png">
 
 # Examples
 
