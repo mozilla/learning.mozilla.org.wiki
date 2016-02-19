@@ -10,7 +10,9 @@ Select photography that is engaging visually and tells a story to engage the use
 * strategically choose photos that contribute to informing users of content than just for aesthetic appeal or decoration
 
 ## Composition
-- focus, focal length
+Choosing photographs with various depths of field that focuses on the subject can help isolate and highlight the subject matter. It is also effective to choose photographs with areas that are out of focus if you want to overlay text above them.
+
+![22885214851_e9163408ce_z](https://cloud.githubusercontent.com/assets/2492510/13184829/f4519898-d6f2-11e5-99b1-fec7aafe3bc0.jpg)
 
 ## Quality
 - resolution
