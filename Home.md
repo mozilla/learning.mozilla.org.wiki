@@ -149,6 +149,16 @@ The git repos all come with their own instructions in their respective README.md
 TEACH_API_URL=http://localhost:8000
 ```
 
+and the Teach API needs the following enviroment values set (or `./teach/settings.py` updated):
+
+```
+IDAPI_URL = os.environ.get('IDAPI_URL', 'http://localhost:1234')
+IDAPI_CLIENT_ID = os.environ.get('IDAPI_CLIENT_ID', 'test')
+IDAPI_CLIENT_SECRET = os.environ.get('IDAPI_CLIENT_SECRET', 'test')
+LOGINAPI_URL = os.environ.get('LOGINAPI_URL', 'http://localhost:3000')
+TEACH_SITE_URL = os.environ.get('TEACH_SITE_URL', 'http://localhost:8008')
+```
+
 Finally, there is one crucial bit missing pertaining to the id.webmaker.org system:
 
 ## bootstrapping id.webmaker.org
