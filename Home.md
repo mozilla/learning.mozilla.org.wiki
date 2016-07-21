@@ -13,6 +13,7 @@ The following is an onboarding document that describes how the learning site wor
 		- serve response
 	- try to resolve as WP stub
 	- try to resolve as static resource
+        - check if there's a locale in the path. If not, figure out which one to add and start route checks again with a redirect
 	- treat as 404
 
 ## 2. content building via routes.jsx
