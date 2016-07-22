@@ -13,8 +13,11 @@ The following is an onboarding document that describes how the learning site wor
 		- serve response
 	- try to resolve as WP stub
 	- try to resolve as static resource
-	- check if there's a locale in the path. If not, figure out which one to add and start route checks again with a redirect
+	- check if there's a locale in the path. If not, figure out which one to add and start route checks again with a redirect (see below)
 	- treat as 404
+
+- locale negotiation:
+When a path is requested that doesn't exactly match an existing route, `app.js` hands off the path to [mofo-localize](https://www.npmjs.com/package/mofo-localize), along with the json in the build step generated from the .properties files and the `accept-language` http request header. Mofo-localize does some best guesses at which locale to send to the user based on the available ones. If it returns a redirect string, `app.js` handles that and starts the route matching process again.
 
 ## 2. content building via routes.jsx
 
@@ -193,4 +196,3 @@ Doesn't matter if you are adding, removing, or modifying an environment variable
 
 - The [environment variables section on README.md](https://github.com/mozilla/learning.mozilla.org#environment-variables) is up to date.
 - Changes are reflected on both your `.env` file and `config/webpack.config.js`
-
