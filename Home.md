@@ -188,7 +188,9 @@ You should now be able to run the whole shebang locally by:
 2. starting the id.wmo service
 3. starting the teach-api (in its virtualenv)
 4. starting learning.moz
-5. navigating to [http://localhost:8008](http://localhost:8008) and finally getting things done :sparkles: 
+5. navigating to [http://localhost:8008](http://localhost:8008)
+6. sign in/up (which only works if everything's set up correctly)
+7. finally getting things done :sparkles: 
 
 # Changing environment variables used in the code
 
