@@ -169,9 +169,9 @@ Finally, there is one crucial bit missing pertaining to the id.webmaker.org syst
 
 In order to use learning.mozilla.org with webmaker user accounts, we need the teach-api installed to manage user sessions, id.webmaker.org installed to broker user authentication, and login.webmaker.org installed to act as user database endpoint. However, for the teach-api to be able to negotiate with id.webmaker.org it needs a "client id" so that id.webmaker.org can verify that the authentication calls are being made by an authorized service.
 
-The README.md does not currently cover how to do that, so: after installing id.webmaker.org, create a new database using the `createdb` command that you get when installing PostgreSQL:
+The README.md does not currently cover how to do that, so: after installing id.webmaker.org, create a new database through bash (or whatever terminal you use) using the `createdb` command that you get when installing PostgreSQL:
 ```
-...> createdb webmaker_oauth_test
+$> createdb webmaker_oauth_test
 ```
 After this, tell id.webmaker.org to run its tests using `npm test`. This will connect to the database, populate it, clear most of it, but leave three client ids for testing purposes. We need to pick one of these to act as the teach-api's client id.
 
