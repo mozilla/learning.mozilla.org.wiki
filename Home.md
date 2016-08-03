@@ -190,9 +190,11 @@ You should now be able to run the whole shebang locally by:
 4. starting learning.moz
 5. navigating to [http://localhost:8008](http://localhost:8008) and finally getting things done :sparkles: 
 
-# Environment Variables
+# Changing environment variables used in the code
 
-Doesn't matter if you are adding, removing, or modifying an environment variable, make sure that
+Whether you are renaming, removing, or changing the default value for an existing environment variable, make sure that:
 
-- The [environment variables section on README.md](https://github.com/mozilla/learning.mozilla.org#environment-variables) is up to date.
-- Changes are reflected on both your `.env` file and `config/webpack.config.js`
+1. The [environment variables section on README.md](https://github.com/mozilla/learning.mozilla.org#environment-variables) is up to date, and note that:
+2. we're following 12-factor practices, so your variable should have a default value that "just works"(tm), and also note that:
+3. `config/webpack.config.js` reflects your changes, and:
+4. your `.env` file reflects the overrides on the default that you need.
