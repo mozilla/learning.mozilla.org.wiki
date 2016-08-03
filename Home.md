@@ -175,7 +175,12 @@ $> createdb webmaker_oauth_test
 ```
 After this, tell id.webmaker.org to run its tests using `npm test`. This will connect to the database, populate it, clear most of it, but leave three client ids for testing purposes. We need to pick one of these to act as the teach-api's client id.
 
-Fire up `psql webmaker_oauth_test` and then:
+Start the postgres CLI client and connect to the webmaker_oauth_test database:
+
+```
+$> psql webmaker_oauth_test`
+```
+Then issue the following update command:
 ```
 psql> update clients set redirect_uri = 'http://localhost:8000/auth/oauth2/callback' where client_id = 'test';
 ```
