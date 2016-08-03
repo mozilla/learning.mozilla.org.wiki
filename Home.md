@@ -180,6 +180,17 @@ Start the postgres CLI client and connect to the webmaker_oauth_test database:
 ```
 $> psql webmaker_oauth_test
 ```
+
+**note:** if you are a Windows user, you will probably get an error because there is "no role <your windows username>" defined. Using the postgresql administrative username and password you picked when you installed postgresql, run the `createuser` CLI utilily:
+
+```
+$> createuser -s -U YourPostgresAdminUsername -W YourWindowsUserName
+```
+
+This creates a new superuser with your windows user name (`-s` setting you use as superuser, `-U ...` being the flag that runs the CLI utility as the postgres admin, and `-W` being the flag that requires you to type the admin password)
+
+**end note**
+
 Then issue the following update command:
 ```
 psql> update clients set redirect_uri = 'http://localhost:8000/auth/oauth2/callback' where client_id = 'test';
