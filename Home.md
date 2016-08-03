@@ -187,11 +187,10 @@ $> psql webmaker_oauth_test
 $> createuser -s -U YourPostgresAdminUsername -W YourWindowsUserName
 ```
 
-This creates a new superuser with your windows user name (`-s` setting you use as superuser, `-U ...` being the flag that runs the CLI utility as the postgres admin, and `-W` being the flag that requires you to type the admin password)
+This creates a new superuser with your windows user name (`-s` setting you use as superuser, `-U ...` being the flag that runs the CLI utility as the postgres admin, and `-W` being the flag that requires you to type the admin password). You should now be able to run the `psql webmaker_oauth_test` command properly.
 
-**end note**
+Once connected with the postgres CLI, issue the following update command:
 
-Then issue the following update command:
 ```
 psql> update clients set redirect_uri = 'http://localhost:8000/auth/oauth2/callback' where client_id = 'test';
 ```
