@@ -178,7 +178,7 @@ After this, tell id.webmaker.org to run its tests using `npm test`. This will co
 Start the postgres CLI client and connect to the webmaker_oauth_test database:
 
 ```
-$> psql webmaker_oauth_test`
+$> psql webmaker_oauth_test
 ```
 Then issue the following update command:
 ```
