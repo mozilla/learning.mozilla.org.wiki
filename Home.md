@@ -45,7 +45,7 @@ Due to legacy reasons, it does **not** build a sidebar based on information in t
 
 #### Force-navigating to "the page you're already on"
 
-If you're on, say, the `/clubs` route, and this route allows for page content that swaps out the original page without affecting the URL, then users have no way of returning to the base `/clubs` page other than to first navigate "somewhere else" and then come back. In order to deal with this, there is a `./lib/resetreload` library that can be required in, with a one line API:
+If you're on a page associated with some route, and this route allows for page content that swaps out the original page without affecting the URL users see, then our users have no way of returning to the base page content other than to first navigate "somewhere else" and then come back. In order to deal with this, there is a `./lib/resetreload` library that can be required in, with a one line API:
 
 ```
 resetreload.shouldResetOnReload(true);
@@ -53,7 +53,7 @@ resetreload.shouldResetOnReload(true);
 
 Calling this in your code (anywhere) will result in the Sidebar's entry for the current page to bypass normal React-Router behaviour (which is "you are navigating to the page you are already on, I will do nothing") and will instead call the page component's `reset()` function, **if it has one defined**. If the page component has no `reset()` function, nothing happens.
 
-Note that anything call instruct the sidebar to reset the current page, but the reset function needs to live on the component that is loaded in for the route you are on, based on `routes.jsx`. In the `/clubs` example, while something deep inside a component inside a component on the page could call `resetreload.shouldResetOnReload(true)`, the reset function must be defined for in the `ClubsPage.jsx` component code, because that is the entry point for the `/clubs` route. 
+Note that anything can instruct the sidebar to reset the current page, but the reset function needs to live on the component that is loaded in for the route you are on, based on `routes.jsx`. In the `/clubs` example, while something deep inside a component inside a component on the page could call `resetreload.shouldResetOnReload(true)`, the reset function must be defined for in the `ClubsPage.jsx` component code, because that is the entry point for the `/clubs` route. 
 
 ## 4. Styling uses LESS
 
