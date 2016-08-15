@@ -144,7 +144,7 @@ This is simply a matter of running `npm start` which is an alias for `node app.j
 
 # Localisation
 
-Please see https://github.com/mozilla/learning.mozilla.org/blob/develop/L10N.md for now on how we do localisation in this project.
+Please see https://github.com/mozilla/learning.mozilla.org/blob/master/L10N.md for now on how we do localisation in this project.
 
 # Full local installation
 
