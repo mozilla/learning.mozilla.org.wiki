@@ -102,45 +102,45 @@ Badge data is negotiated through the `./lib/badges-api.js` code. This code, like
 
 # The build system
 
-*Here be dragons.*
+The build system comprises testing and building, using the following tools:
 
-As a project with a fair bit of legacy heritage, the build system is no on par with most of our other projects, relying on several different layers of technology, some no longer used, some used better in newer projects. testing involves one highly convoluted test pass, and one fairly straight forward on.
+- eslint for JS rule enforcement
+- mocha for unit and coverage testing 
+- lessc with chokidar for compiling less into CSS
+- webpack for creating client and server bundles
+- chokidar for performing file-watching outside of webpack's ability to do the same.
 
-## 1. assertion testing
+## 1. eslint
 
-`mocha` is used for straight-forward testing using standard `describe` / `it.should(...)` assertion tests, running over all files in the `./test` directory.
+Eslint runs on the entire codebase with rules very similar to, but currently not quite on par with, the [mofo-style](https://github.com/mozillafoundation/mofo-style) rules. Work is ongoing to make sure the entire codebase gets uplifted to follow our intended rules.
 
-## 2. browser testing
+## 2. Mocha
 
-`phantom` is used for straight forward browser testing using `test/browser/run-in-phantom.js` as entry point. It loads the website from the `dist` bundle into a headless browser and then runs a whole bunch of assertion tests against the site "as loaded in a browser and used by a user".
+Mocha is used to run tests against the compiled client and server code. Of specific use is the `app.test.js` file, which runs the server and can test actual results obtained via normal HTTP requests.
 
-## 3. smoke testing
+## 3. lessc with chokidar
 
-*Here be the true dragons.*
+lessc isn't very good at monitoring lots of files, so we have a [chokidar](https://www.npmjs.com/package/chokidar) task that watches for changes to any file in the `./less` directory, and if it sees any, runs `npm run less` to recompile the CSS. This allows us to edit arbitrary LESS files without needing to artificially resave the index.less file to trigger a proper less compile. 
 
-:warning: :dragon: :snake: :warning: 
+## 4. Webpack
 
-The gulp process is a bit more convoluted because it used to be based on pregenerating the entire site as static content, which we no longer do.
+There are two webpack tasks, one for building the server library that we use in `app.js`, and one for building the client bundle that users get served via their browser. Both these tasks can either run "once, to completion", for deployment purposes, or "in watch mode", where they monitor changes to any files involved in the library and bundle, doing recompiles as necessary if any of these files are modified.
 
-`gulp test` starts by executing the `copy-static-files`, `less`, and `webpack` tasks, which builds the project into the `dist` directory.
+## 5. running the tests
 
-Once done, it starts the `test-react-warnings` task defined in the `./gulp/test.tasks.js` file. This test task runs the `createIndexFileStream` function from `./gulp/shared/index.functions.js`, which builds an `indexStaticWatcher` and runs its build function, which in turns reports any errors/warnings that occur during that.
+Standard procedure applies: `npm test`
 
-`indexStaticWatcher` is defined in `./lib/build/index-static-watcher.js`, and its `build()` function effectively kicks off a custom webpack compile run based on the configuration file located in `./config/index.static.config`. The resulting bundle is then used to build a new `IndexFileStream`, and *its errors* are the ones that are passed through into the test task for determining whether or not any failures occured.
+## 6. running in dev mode
 
-The `IndexFileStream` is defined in `./lib/build/gulp-index-file-stream`, and loads the custom webpack-generated site bundle, extracting the URL information (which still come from routes.jsx), converting each url to a *virtual file*, which can be loaded in as if it were a real file for serving/testing. Which we don't do, because the only thing we catch is warnings/errors during the file generation process (the stream of virtual files is discarded once it's done generating).
+Running the codebase for development purposes is simply a matter of running `npm start`, which is an alias for a whole bunch of npm scripts that kick off the various compile and watch tasks. Once you see the following text fly by, you can fire up [http://localhost:8008](http://localhost:8008) successfully:
 
-:warning: :dragon: :snake: :warning: 
-
-### tl;dr
-
-- `mocha` runs regular tests with `sinon` assertion testing.
-- `pantom` runs regular browser tests with `sinon` assertion testing.
-- `gulp` runs a webpack build of the site and checks whether all URLs compile to HTML properly, using  spaghetti logic.
-
-## 4. running in dev mode
-
-This is simply a matter of running `npm start` which is an alias for `node app.js`. There be no dragons here.
+```
+==================================================
+=                                                =
+=          Server listening on port 8008         =
+=                                                =
+==================================================
+```
 
 # Localisation
 
