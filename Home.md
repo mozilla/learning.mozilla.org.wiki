@@ -108,29 +108,62 @@ The build system comprises testing and building, using the following tools:
 - mocha for unit and coverage testing 
 - lessc with chokidar for compiling less into CSS
 - webpack for creating client and server bundles
+- a custom site crawler for internal link checking
 - chokidar for performing file-watching outside of webpack's ability to do the same.
 
 ## 1. eslint
 
 Eslint runs on the entire codebase with rules very similar to, but currently not quite on par with, the [mofo-style](https://github.com/mozillafoundation/mofo-style) rules. Work is ongoing to make sure the entire codebase gets uplifted to follow our intended rules.
 
+There are two eslint tasks:
+
+1. `npm run lint` - runs linting on the entire codebase
+2. `npm run lint:fix` - runs linting with automatic "fix everything that can be fixed" file modifications
+
 ## 2. Mocha
 
 Mocha is used to run tests against the compiled client and server code. Of specific use is the `app.test.js` file, which runs the server and can test actual results obtained via normal HTTP requests.
+
+There is one mocha task:
+
+1. `npm run test:mocha` - runs all the mocha tests
 
 ## 3. lessc with chokidar
 
 lessc isn't very good at monitoring lots of files, so we have a [chokidar](https://www.npmjs.com/package/chokidar) task that watches for changes to any file in the `./less` directory, and if it sees any, runs `npm run less` to recompile the CSS. This allows us to edit arbitrary LESS files without needing to artificially resave the index.less file to trigger a proper less compile. 
 
+There are two lessc tasks:
+
+1. `npm run less` - runs a single less compile
+2. `npm run start:less` - starts a watch test that triggers recompiles everytime a file in `./less` changes
+
 ## 4. Webpack
 
 There are two webpack tasks, one for building the server library that we use in `app.js`, and one for building the client bundle that users get served via their browser. Both these tasks can either run "once, to completion", for deployment purposes, or "in watch mode", where they monitor changes to any files involved in the library and bundle, doing recompiles as necessary if any of these files are modified.
 
-## 5. running the tests
+There are two webpack tasks:
+
+1. `npm run webpack:client` - runs the client bundle compile
+2. `npm run webpack:server` - runs the server library compile
+
+These tasks also have watch counterparts:
+
+1. `npm run start:client` - runs `webpack:client` in --watch mode
+2. `npm run start:server` - runs `webpack:server` in --watch mode
+
+## 5. Web crawler
+
+We run a custom web crawler on the server that `app.js` starts, run as `node spider.js`, which aggregates the list of internal links across out pages, looking for 404 errors and locale quirks. The first behaviour is an error, the second a warning-only.
+
+## 6. Chokidar watching inside `app.js`
+
+Since the server needs to make sure it's always running with the latest code, there is a chokidar task defined inside `app.js` that looks for changes to content in the `./build` directory, which houses the server library based on our code. If that changes, the app uncaches its already-required server library, re-requires it, and then rebinds its router.
+
+## Running the tests
 
 Standard procedure applies: `npm test`
 
-## 6. running in dev mode
+## Running in dev mode
 
 Running the codebase for development purposes is simply a matter of running `npm start`, which is an alias for a whole bunch of npm scripts that kick off the various compile and watch tasks. Once you see the following text fly by, you can fire up [http://localhost:8008](http://localhost:8008) successfully:
 
